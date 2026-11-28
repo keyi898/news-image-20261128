@@ -3,6 +3,10 @@
 Entry for the make.fun bounty "Sum up 28 November's world news in one image"
 (`news-image-20261128`).
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/keyi898/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/keyi898/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 One 1024×1024 PNG sums up Saturday 28 November 2026: a dated header, six
 story panels with short labels and simple pictograms, and an "also today"
 strip. It is drawn programmatically by `draw.py` (Pillow primitives and
